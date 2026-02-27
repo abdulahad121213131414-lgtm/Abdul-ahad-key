@@ -1,1 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABDUL AHAD MOD MENU</title>
 
+<style>
+body{
+    background:black;
+    font-family:Arial;
+    text-align:center;
+    color:white;
+    margin:0;
+}
+
+.profile{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid cyan;
+    box-shadow:0 0 25px cyan;
+    margin-top:40px;
+}
+
+input{
+    padding:12px;
+    width:280px;
+    border-radius:25px;
+    background:black;
+    color:lime;
+    border:1px solid gray;
+    text-align:center;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+button{
+    padding:10px 20px;
+    margin-top:15px;
+    border:none;
+    border-radius:20px;
+    background:cyan;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00bbbb;
+}
+
+.copy-btn{
+    display:none;
+    background:lime;
+    margin-left:10px;
+}
+
+.telegram-box{
+    margin-top:25px;
+    padding:15px;
+    border:1px solid #444;
+    width:260px;
+    margin-left:auto;
+    margin-right:auto;
+    border-radius:10px;
+}
+
+.join-btn{
+    background:linear-gradient(to right, pink, cyan);
+    margin-top:10px;
+}
+
+.subscribe{
+    font-size:40px;
+    margin-top:40px;
+    text-shadow:0 0 10px red,0 0 20px red,0 0 40px red;
+}
+</style>
+</head>
+
+<body>
+
+<img src="https://i.ibb.co/rfxLZv0H/launcher.jpg" class="profile">
+
+<h2 style="color:#ff00ff;">ABDUL AHAD KEY</h2>
+<p style="color:cyan;">V1 - MOD MENU</p>
+
+<input type="text" id="keyInput" placeholder="Press Generate" readonly>
+<br>
+
+<button onclick="generateKey()">GENERATE KEY</button>
+<button id="copyBtn" class="copy-btn" onclick="copyKey()">COPY</button>
+
+<p id="msg" style="color:lime;"></p>
+
+<div class="telegram-box">
+    ❤️ Any Problem? Join Telegram
+    <br>
+    <a href="https://t.me/+U5Q3q0j3tXphMWI1" target="_blank">
+        <button class="join-btn">Join Now</button>
+    </a>
+</div>
+
+<div class="subscribe">SUBSCRIBE</div>
+
+<script>
+function generateKey(){
+    let randomNumber = Math.floor(100000 + Math.random() * 900000);
+    let key = "ABDUL_AHAD_VAI_" + randomNumber;
+    document.getElementById("keyInput").value = key;
+    document.getElementById("copyBtn").style.display = "inline-block";
+    document.getElementById("msg").innerHTML="";
+}
+
+function copyKey(){
+    let text = document.getElementById("keyInput").value;
+    navigator.clipboard.writeText(text).then(function(){
+        document.getElementById("msg").innerHTML="✅ Copied Successfully!";
+    });
+}
+</script>
+
+</body>
+</html>
